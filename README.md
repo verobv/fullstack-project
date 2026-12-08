@@ -4,8 +4,8 @@
 
 | day | hours | what I did  |
 | :----:|:-----| :-----|
-| 07.12. | 3    | tutustuminen JavaFX:n |
-| 08.12. |     | käyttöliittymän alustava toteutus, todojen luominen |
+| 07.12. | 2    | Setting up github, deciding on an application and roadmap |
+| 08.12. |   3  | Setting up relational database, initial tables |
 | 09.12. |     | käyttäjänhallinta, tallennus tiedostoon, rakenteen refaktorointi |
 |       |     | sovelluksen rakenteen refaktorointi |
 |       |     | määrittelydokumentti |
